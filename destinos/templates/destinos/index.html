@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageLGT: Planifica tu viaje perfecto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>VOYAGE LGT</h1>
+            <p>PLANIFICA TU VIAJE PERFECTO</p>
+        </div>
+
+        <a href="#" class="logo"> VOYAGE LGT </a>
+
+        <div class="menu">
+            <a href="#home">Inicio</a>
+            <a href="#destinos">Destinos</a>
+            <a href="#turisticos">Puntos Turísticos</a>
+            <a href="#vuelos">Vuelos</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="menu2">
+            <a href="#"><i class='bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bxl-facebook-square'></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text"> 
+            <h5>Tu viaje perfecto</h5>
+            <h1 id="typed"></h1>
+            <p>Planifica tu viaje perfecto <br> Encuentra tu destino ideal en este momento</p>
+            <a href="#" class="btn">Crea una cuenta</a>
+        </div>
+    </section>
+
+    <section class="columnas" id="destinos">
+        <div data-aos="zoom-in-down" class="col-content">
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/paris.jpg" alt="Paris">
+                </div>
+                <h4>Destinos más visitados</h4>
+            </div>
+      
+            <div class="row" id="vuelos">
+                <div class="row-img">
+                    <img src="img/noruega.jpg" alt="Noruega">
+                </div>
+                <h4>Puntos turísticos populares</h4>
+            </div>
+
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/cuenca.jpg" alt="cuenca">
+                </div>
+                <h4>Destinos en calma</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="ofertas" id="turisticos">
+        <div class="ofertas-img">
+            <img src="img/planeacion.jpg" alt="planeacion">
+        </div>
+        <div class="ofertas-text">
+            <h5>Planifica tu viaje ideal</h5>
+            <h2>Conoce las ofertas</h2>
+            <p>Encuentra los mejores destinos y adáptalos a tu presupuesto.</p>
+            <a href="#" class="btn">Planifica ahora</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <article class="categoria-viajes">
+                        <img class="cat-viajes-imagen" src="img/brasil.jpg" alt="Brasil">
+                        <div class="categoria-viajes-content">
+                            <h3>América del Sur</h3>
+                            <p>Playas, Naturaleza y Cultura</p>
+                            <a href="#" class="btn">Explorar</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="swiper-slide">
+                    <article class="categoria-viajes">
+                        <img class="cat-viajes-imagen" src="img/italia.jpg" alt="Europa">
+                        <div class="categoria-viajes-content">
+                            <h3>Europa</h3>
+                            <p>Historia, Gastronomía y Arte</p>
+                            <a href="#" class="btn">Explorar</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="swiper-slide">
+                    <article class="categoria-viajes">
+                        <img class="cat-viajes-imagen" src="img/noruega.jpg" alt="Nórdicos">
+                        <div class="categoria-viajes-content">
+                            <h3>Países Nórdicos</h3>
+                            <p>Auroras boreales y Paisajes</p>
+                            <a href="#" class="btn">Explorar</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-scrollbar"></div>
+        </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+        <div data-aos="fade-up" class="contacto-content">
+            <div class="contacto-text">
+                <h5>Escríbenos</h5>
+                <h2>Contacto</h2>
+                <p>¿Tienes dudas o deseas planificar tu viaje? Déjanos un mensaje.</p>
+            </div>
+            <form id="form-contacto">
+                <div class="input-box">
+                    <input type="text" id="nombre" placeholder="Nombre completo">
+                    <span class="error-msg" id="error-nombre"></span>
+                </div>
+                <div class="input-box">
+                    <input type="email" id="email" placeholder="Correo electrónico">
+                    <span class="error-msg" id="error-email"></span>
+                </div>
+                <div class="input-box">
+                    <textarea id="mensaje" rows="5" placeholder="Tu mensaje"></textarea>
+                    <span class="error-msg" id="error-mensaje"></span>
+                </div>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
