@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VoyageLGT: Planifica tu viaje perfecto</title>
     {% load static %}
-    <link rel="stylesheet" href="{% static 'estilos.css' %}">
-    <link rel="stylesheet" href="{% static boxicons.min.css %}">
+    <link rel="stylesheet" href="{% static 'destinos/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'destinos/boxicons.min.css' %}">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
@@ -49,21 +49,21 @@
         <div data-aos="zoom-in-down" class="col-content">
             <div class="row">
                 <div class="row-img">
-                    <img src="img/paris.jpg" alt="Paris">
+                    <img src="{% static 'destinos/img/paris.jpg' %}" alt="Paris">
                 </div>
                 <h4>Destinos más visitados</h4>
             </div>
       
             <div class="row" id="vuelos">
                 <div class="row-img">
-                    <img src="img/noruega.jpg" alt="Noruega">
+                    <img src="{% static 'destinos/img/noruega.jpg' %}" alt="Noruega">
                 </div>
                 <h4>Puntos turísticos populares</h4>
             </div>
 
             <div class="row">
                 <div class="row-img">
-                    <img src="img/cuenca.jpg" alt="cuenca">
+                    <img src="{% static 'destinos/img/cuenca.jpg' %}" alt="cuenca">
                 </div>
                 <h4>Destinos en calma</h4>
             </div>
@@ -72,7 +72,7 @@
 
     <section class="ofertas" id="turisticos">
         <div class="ofertas-img">
-            <img src="img/planeacion.jpg" alt="planeacion">
+            <img src="{% static 'destinos/img/planeacion.jpg' %}" alt="planeacion">
         </div>
         <div class="ofertas-text">
             <h5>Planifica tu viaje ideal</h5>
@@ -87,7 +87,7 @@
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <article class="categoria-viajes">
-                        <img class="cat-viajes-imagen" src="img/brasil.jpg" alt="Brasil">
+                        <img class="cat-viajes-imagen" src="{% static 'destinos/img/brasil.jpg' %}" alt="Brasil">
                         <div class="categoria-viajes-content">
                             <h3>América del Sur</h3>
                             <p>Playas, Naturaleza y Cultura</p>
@@ -98,7 +98,7 @@
 
                 <div class="swiper-slide">
                     <article class="categoria-viajes">
-                        <img class="cat-viajes-imagen" src="img/italia.jpg" alt="Europa">
+                        <img class="cat-viajes-imagen" src="{% static 'destinos/img/italia.jpg' %}" alt="Europa">
                         <div class="categoria-viajes-content">
                             <h3>Europa</h3>
                             <p>Historia, Gastronomía y Arte</p>
@@ -109,7 +109,7 @@
 
                 <div class="swiper-slide">
                     <article class="categoria-viajes">
-                        <img class="cat-viajes-imagen" src="img/noruega.jpg" alt="Nórdicos">
+                        <img class="cat-viajes-imagen" src="{% static 'destinos/img/noruega.jpg' %}" alt="Nórdicos">
                         <div class="categoria-viajes-content">
                             <h3>Países Nórdicos</h3>
                             <p>Auroras boreales y Paisajes</p>
