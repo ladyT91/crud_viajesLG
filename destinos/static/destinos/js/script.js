@@ -5,10 +5,10 @@ window.addEventListener('scroll', function(){
 });
 
 const imagenes = [
-    'img/londres1.jpg',
-    'img/tour1.jpg',
-    'img/londres2.jpg',
-    'img/tour2.jpg'
+    '/static/destinos/img/londres1.jpg',
+    '/static/destinos/img/tour1.jpg',
+    '/static/destinos/img/londres2.jpg',
+    '/static/destinos/img/tour2.jpg'
 ];
 
 const heroSection = document.querySelector('.hero');
